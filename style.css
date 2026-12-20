@@ -78,15 +78,15 @@ h3 { font-size: 1.05rem; font-weight: normal; margin-bottom: 0.4rem; }
 .intro {
   display: flex;
   align-items: center;
-  gap: 1.4rem;
+  gap: 1.6rem;
   margin-bottom: 2rem;
 }
 .intro .links { margin-bottom: 0; }
 .intro .subtitle { margin-bottom: 0.6rem; }
 .headshot {
-  width: 104px;
-  height: 104px;
-  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  border-radius: 14px;
   object-fit: cover;
   flex-shrink: 0;
 }
@@ -208,7 +208,7 @@ p { margin-bottom: 1rem; }
 @media (max-width: 500px) {
   body { padding: 1.2rem 1rem 3rem; }
   h1 { font-size: 1.5rem; }
-  .headshot { width: 76px; height: 76px; }
+  .headshot { width: 104px; height: 104px; border-radius: 10px; }
   .intro { gap: 1rem; }
   .city-grid { grid-template-columns: 1fr 1fr; }
 }
