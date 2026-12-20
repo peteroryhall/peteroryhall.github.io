@@ -75,6 +75,22 @@ h3 { font-size: 1.05rem; font-weight: normal; margin-bottom: 0.4rem; }
 .links a { color: var(--muted); }
 .links a:hover { color: var(--accent); }
 
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.intro .links { margin-bottom: 0; }
+.headshot {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
 p { margin-bottom: 1rem; }
 
 .pub {
@@ -192,5 +208,6 @@ p { margin-bottom: 1rem; }
 @media (max-width: 500px) {
   body { padding: 1.2rem 1rem 3rem; }
   h1 { font-size: 1.5rem; }
+  .headshot { width: 96px; height: 96px; }
   .city-grid { grid-template-columns: 1fr 1fr; }
 }
