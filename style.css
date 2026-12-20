@@ -77,15 +77,15 @@ h3 { font-size: 1.05rem; font-weight: normal; margin-bottom: 0.4rem; }
 
 .intro {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1.4rem;
   margin-bottom: 2rem;
 }
 .intro .links { margin-bottom: 0; }
+.intro .subtitle { margin-bottom: 0.6rem; }
 .headshot {
-  width: 140px;
-  height: 140px;
+  width: 104px;
+  height: 104px;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
@@ -208,6 +208,7 @@ p { margin-bottom: 1rem; }
 @media (max-width: 500px) {
   body { padding: 1.2rem 1rem 3rem; }
   h1 { font-size: 1.5rem; }
-  .headshot { width: 96px; height: 96px; }
+  .headshot { width: 76px; height: 76px; }
+  .intro { gap: 1rem; }
   .city-grid { grid-template-columns: 1fr 1fr; }
 }
