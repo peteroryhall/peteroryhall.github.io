@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Running · Peter Rory Hall</title>
-  <link rel="stylesheet" href="style.css?v=20261220c">
+  <link rel="stylesheet" href="style.css?v=20261229">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     .chart-wrap {
@@ -15,7 +15,7 @@
     .race-table {
       width: 100%;
       border-collapse: collapse;
-      font-family: "Helvetica Neue", sans-serif;
+      font-family: var(--sans);
       font-size: 0.85rem;
       margin-bottom: 2rem;
     }
@@ -49,7 +49,7 @@
     .club-section { margin-bottom: 1.5rem; }
     .club-name { font-weight: 600; font-size: 0.95rem; }
     .club-meta {
-      font-family: "Helvetica Neue", sans-serif;
+      font-family: var(--sans);
       font-size: 0.8rem;
       color: var(--muted);
       margin-top: 0.1rem;
@@ -160,9 +160,9 @@
       labels: raceTimes.map(r => r.label),
       datasets: [{
         data: plotData,
-        borderColor: '#2a6496',
+        borderColor: '#1f4f8f',
         backgroundColor: 'rgba(42,100,150,0.08)',
-        pointBackgroundColor: raceTimes.map((r, i) => i === raceTimes.length - 1 ? '#3a7d44' : '#2a6496'),
+        pointBackgroundColor: raceTimes.map((r, i) => i === raceTimes.length - 1 ? '#2f7d4f' : '#1f4f8f'),
         pointRadius: 6,
         pointHoverRadius: 8,
         borderWidth: 2,
@@ -188,16 +188,16 @@
           ticks: {
             stepSize: tickStep,
             callback: v => fmtTime(baseline - v),
-            font: { family: 'Helvetica Neue', size: 11 },
-            color: '#666',
+            font: { family: 'Inter', size: 11 },
+            color: '#5b6577',
           },
           grid: { color: '#e0e0dc' },
           border: { display: false },
         },
         x: {
           ticks: {
-            font: { family: 'Helvetica Neue', size: 11 },
-            color: '#666',
+            font: { family: 'Inter', size: 11 },
+            color: '#5b6577',
           },
           grid: { display: false },
           border: { display: false },
