@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Running · Peter Rory Hall</title>
-  <link rel="stylesheet" href="style.css?v=20261229">
+  <link rel="stylesheet" href="style.css?v=20261229c">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     .chart-wrap {
@@ -55,7 +55,7 @@
       margin-top: 0.1rem;
     }
     .club-meta a { color: var(--muted); }
-    .club-meta a:hover { color: var(--accent); }
+    
   </style>
 </head>
 <body>
@@ -160,9 +160,9 @@
       labels: raceTimes.map(r => r.label),
       datasets: [{
         data: plotData,
-        borderColor: '#1f4f8f',
+        borderColor: '#111',
         backgroundColor: 'rgba(42,100,150,0.08)',
-        pointBackgroundColor: raceTimes.map((r, i) => i === raceTimes.length - 1 ? '#2f7d4f' : '#1f4f8f'),
+        pointBackgroundColor: raceTimes.map((r, i) => i === raceTimes.length - 1 ? '#2f7d4f' : '#111'),
         pointRadius: 6,
         pointHoverRadius: 8,
         borderWidth: 2,
@@ -189,7 +189,7 @@
             stepSize: tickStep,
             callback: v => fmtTime(baseline - v),
             font: { family: 'Inter', size: 11 },
-            color: '#5b6577',
+            color: '#111',
           },
           grid: { color: '#e0e0dc' },
           border: { display: false },
@@ -197,7 +197,7 @@
         x: {
           ticks: {
             font: { family: 'Inter', size: 11 },
-            color: '#5b6577',
+            color: '#111',
           },
           grid: { display: false },
           border: { display: false },
