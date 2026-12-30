@@ -22,7 +22,7 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.65;
-  max-width: 720px;
+  max-width: 660px;
   margin: 0 auto;
   padding: 2rem 1.5rem 4rem;
   -webkit-font-smoothing: antialiased;
@@ -64,7 +64,7 @@ h2 {
   font-weight: 600;
   letter-spacing: -0.01em;
   position: relative;
-  margin: 2.75rem 0 1.1rem;
+  margin: 1.75rem 0 1.1rem;
   padding-bottom: 0.45rem;
   border-bottom: 1px solid var(--border);
 }
@@ -127,8 +127,33 @@ p { margin-bottom: 1rem; }
   padding-bottom: 1.1rem;
   border-bottom: 1px solid var(--border-soft);
 }
-.pub:last-child, .pub:has(+ h2) { border-bottom: none; }
+.pub:last-child, .pub:has(+ h2), .pub:has(+ footer) { border-bottom: none; }
 .pub-title { font-weight: 500; line-height: 1.5; }
+.pub-meta strong { font-weight: 600; }
+.pub:has(+ .more) { border-bottom: none; padding-bottom: 0; }
+.more { display: inline-block; font-size: 0.9rem; font-weight: 500; border-bottom: 1px solid rgba(17, 17, 17, 0.35); }
+.more:hover { border-bottom-color: var(--text); }
+
+.news { list-style: none; }
+.news li {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  padding: 0.3rem 0;
+}
+.news-date { font-size: 0.85rem; font-weight: 600; font-variant-numeric: tabular-nums; padding-top: 0.1rem; }
+
+.entry + .entry { margin-top: 0.25rem; }
+.entry-head { font-weight: 600; margin-bottom: 0.15rem; }
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+}
 .pub-meta {
   font-size: 0.85rem;
   color: var(--muted);
@@ -153,22 +178,13 @@ p { margin-bottom: 1rem; }
   position: relative;
   font-size: 0.95rem;
   line-height: 1.5;
-  padding: 0.22rem 0 0.22rem 1.25rem;
-}
-.awards-group li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.72em;
-  width: 7px;
-  height: 7px;
-  border: 1.5px solid var(--accent);
-  border-radius: 50%;
+  padding: 0.22rem 0;
 }
 .award-meta {
   font-size: 0.82rem;
   color: var(--muted);
   margin-left: 0.5rem;
+  white-space: nowrap;
 }
 
 .city-grid {
@@ -272,5 +288,6 @@ p { margin-bottom: 1rem; }
   .headshot { width: 104px; height: 104px; border-radius: 10px; }
   .intro { gap: 1rem; }
   .awards-group { grid-template-columns: 2.6rem 1fr; gap: 0.8rem; }
+  .news li { grid-template-columns: 4.3rem 1fr; gap: 0.8rem; }
   .city-grid { grid-template-columns: 1fr 1fr; }
 }
