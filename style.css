@@ -134,16 +134,6 @@ p { margin-bottom: 1rem; }
 .more { display: inline-block; font-size: 0.9rem; font-weight: 500; border-bottom: 1px solid rgba(17, 17, 17, 0.35); }
 .more:hover { border-bottom-color: var(--text); }
 
-.news { list-style: none; }
-.news li {
-  display: grid;
-  grid-template-columns: 5rem 1fr;
-  gap: 1rem;
-  font-size: 0.95rem;
-  line-height: 1.5;
-  padding: 0.3rem 0;
-}
-.news-date { font-size: 0.85rem; font-weight: 600; font-variant-numeric: tabular-nums; padding-top: 0.1rem; }
 
 .entry + .entry { margin-top: 0.25rem; }
 .entry-head { font-weight: 600; margin-bottom: 0.15rem; }
@@ -288,6 +278,5 @@ footer {
   .headshot { width: 104px; height: 104px; border-radius: 10px; }
   .intro { gap: 1rem; }
   .awards-group { grid-template-columns: 2.6rem 1fr; gap: 0.8rem; }
-  .news li { grid-template-columns: 4.3rem 1fr; gap: 0.8rem; }
   .city-grid { grid-template-columns: 1fr 1fr; }
 }
